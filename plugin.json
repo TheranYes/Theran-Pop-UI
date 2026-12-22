@@ -1,0 +1,21 @@
+{
+  "name": "theran-pop-web-style",
+  "displayName": "Theran Pop Web Style",
+  "version": "1.0.0",
+  "description": "Apply Heran Mei's Neo-Pop Tactile design system, CSS theme tokens, custom scrollbar, motion physics, and reusable UI primitives to React/Next.js apps.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Heran Mei",
+    "url": "https://heranmei.dev"
+  },
+  "homepage": "https://heranmei.dev/style",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheranYes/Theran-Pop-UI"
+  },
+  "suggestedPrompts": [
+    "Apply theran-pop-web-style to this Next.js app",
+    "Add the Neo-Pop Tactile theme tokens, custom scrollbar, and UI primitives here",
+    "Audit this page against theran-pop-web-style rules and anti-patterns"
+  ]
+}

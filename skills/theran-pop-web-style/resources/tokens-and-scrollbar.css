@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+/* -------------------------------------------------------------------------- */
+/* NEO-POP TACTILE DESIGN SYSTEM - PRESET COLORWAYS                          */
+/* -------------------------------------------------------------------------- */
+
+:root,
+[data-theme="berry"] {
+  --bg-canvas: #ffc5c6;
+  --bg-surface: #ffd6d7;
+  --accent-primary: #dc1755;
+  --accent-shadow: #c71243;
+  --wave-1: #ffbdbe;
+  --wave-2: #ffa3a4;
+  --fg-main: #1c1b1b;
+  --fg-muted: #5a4e50;
+
+  --shadow-sm: 0 4px 0 var(--accent-shadow);
+  --shadow-md: 0 8px 0 var(--accent-shadow);
+  --shadow-lg: 0 12px 0 var(--accent-shadow);
+  --border-tactile: 2px solid var(--accent-primary);
+
+  --nav-dot-bg: #f4efef;
+  --nav-dot-text: #4b4243;
+}
+
+[data-theme="matcha"] {
+  --bg-canvas: #dcedd9;
+  --bg-surface: #eaf7e8;
+  --accent-primary: #89bb68;
+  --accent-shadow: #628a15;
+  --wave-1: #cfe3cb;
+  --wave-2: #bedcbd;
+  --fg-main: #172317;
+  --fg-muted: #465546;
+
+  --shadow-sm: 0 4px 0 var(--accent-shadow);
+  --shadow-md: 0 8px 0 var(--accent-shadow);
+  --shadow-lg: 0 12px 0 var(--accent-shadow);
+  --border-tactile: 2px solid var(--accent-primary);
+
+  --nav-dot-bg: #edf6eb;
+  --nav-dot-text: #32442e;
+}
+
+[data-theme="lavender"] {
+  --bg-canvas: #ede4f8;
+  --bg-surface: #f4effd;
+  --accent-primary: #7c3aed;
+  --accent-shadow: #5b21b6;
+  --wave-1: #e2d5f3;
+  --wave-2: #d5c2ee;
+  --fg-main: #1c1527;
+  --fg-muted: #534763;
+
+  --shadow-sm: 0 4px 0 var(--accent-shadow);
+  --shadow-md: 0 8px 0 var(--accent-shadow);
+  --shadow-lg: 0 12px 0 var(--accent-shadow);
+  --border-tactile: 2px solid var(--accent-primary);
+
+  --nav-dot-bg: #f7f2fd;
+  --nav-dot-text: #412f5a;
+}
+
+[data-theme="sky"] {
+  --bg-canvas: #d8f0fa;
+  --bg-surface: #e7f7fd;
+  --accent-primary: #6fc5d7;
+  --accent-shadow: #329ab8;
+  --wave-1: #c9e8f5;
+  --wave-2: #b8e0f1;
+  --fg-main: #132229;
+  --fg-muted: #455660;
+
+  --shadow-sm: 0 4px 0 var(--accent-shadow);
+  --shadow-md: 0 8px 0 var(--accent-shadow);
+  --shadow-lg: 0 12px 0 var(--accent-shadow);
+  --border-tactile: 2px solid var(--accent-primary);
+
+  --nav-dot-bg: #eef9fd;
+  --nav-dot-text: #274954;
+}
+
+[data-theme="midnight"] {
+  --bg-canvas: #15161b;
+  --bg-surface: #20222a;
+  --accent-primary: #f1416d;
+  --accent-shadow: #862b52;
+  --wave-1: #232530;
+  --wave-2: #2b2d3b;
+  --fg-main: #f3f4f6;
+  --fg-muted: #9ca3af;
+
+  --shadow-sm: 0 4px 0 var(--accent-shadow);
+  --shadow-md: 0 8px 0 var(--accent-shadow);
+  --shadow-lg: 0 12px 0 var(--accent-shadow);
+  --border-tactile: 2px solid var(--accent-primary);
+
+  --nav-dot-bg: #2d303d;
+  --nav-dot-text: #e2e8f0;
+}
+
+/* Dynamic alias bindings for existing site components */
+:root {
+  --background: var(--bg-canvas);
+  --hero-bg: var(--bg-canvas);
+  --foreground: var(--fg-main);
+  --title-accent: var(--accent-primary);
+  --float-bg: var(--bg-surface);
+  --nav-pill: var(--accent-primary);
+  --nav-pill-shadow: var(--accent-shadow);
+}
+
+body {
+  font-family: var(--font-inter);
+  background: var(--hero-bg);
+  color: var(--foreground);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Custom Neo-Pop Tactile Scrollbar */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--accent-primary) 40%, transparent);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+  transition: background-color 0.15s ease;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--accent-primary) 70%, transparent);
+}
+
+*::-webkit-scrollbar-thumb:active {
+  background-color: var(--accent-primary);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--accent-primary) 45%, transparent) transparent;
+  }
+}
+
+@keyframes wave-drift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-wave-drift {
+  animation: wave-drift 100s linear infinite;
+}
+
+.animate-wave-drift-reverse {
+  animation: wave-drift 120s linear infinite reverse;
+}
+
+@keyframes dash-march-cw {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-dash-march {
+  animation: dash-march-cw 0.85s linear infinite;
+}

@@ -16,7 +16,7 @@ A portable, modular design system and component specification powering this port
 * **Continuous Soft Radii**: Heavy pill geometry (`rounded-full`) on navigation, tags, search bars, buttons, and custom scrollbars, paired with organic curved cards (`rounded-2xl`, `rounded-3xl`).
 * **Themed Translucent Scrollbar**: Global `rounded-full` scrollbar thumb in `globals.css` using `color-mix(in srgb, var(--accent-primary) 40%, transparent)` (increasing to `70%` on hover and `100%` on active drag) with a transparent track.
 * **Playful Micro-Physics**: Grounded 3D buttons highlight on hover and physically depress on press (translating downward while collapsing shadow depth, with optional eased `motion` squash-and-stretch), while pills/chips can lift subtly on hover.
-* **Approachable Typography**: Modern sans-serif (`Inter` via `--font-inter`) with an intentional **all-lowercase** convention for titles, tabs, badges, and action labels.
+* **Approachable Typography**: Geometric rounded sans-serif (`Outfit` via `--font-outfit`) with an intentional **all-lowercase** convention for titles, tabs, badges, and action labels.
 
 ---
 

@@ -112,7 +112,7 @@
 }
 
 body {
-  font-family: var(--font-inter);
+  font-family: var(--font-outfit);
   background: var(--hero-bg);
   color: var(--foreground);
   transition: background-color 0.4s ease, color 0.4s ease;

@@ -22,7 +22,7 @@ Inspect the target repository's `package.json`:
 1. Confirm React and Next.js (or Vite/React) plus Tailwind CSS v4 (`@import "tailwindcss";` in CSS).
 2. Ensure `motion` and `lucide-react` are installed. If either is missing, install them:
    `npm install motion lucide-react`
-3. Check font setup: load `Inter` (`--font-inter`) in the root layout (`next/font/google` in Next.js, or `@fontsource/inter` / Google Fonts `<link>` + `:root { --font-inter: "Inter", sans-serif; }` in Vite/React) and set `body { font-family: var(--font-inter); }`.
+3. Check font setup: load `Outfit` (`--font-outfit`) in the root layout (`next/font/google` in Next.js, or `@fontsource/outfit` / Google Fonts `<link>` + `:root { --font-outfit: "Outfit", sans-serif; }` in Vite/React) and set `body { font-family: var(--font-outfit); }`.
 
 ---
 
